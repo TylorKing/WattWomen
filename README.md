@@ -4,9 +4,9 @@ A native Windows data logger for Atorch wattmeters that report over Bluetooth Lo
 Live charts, chainable filters, notes on the chart, saved sessions, and an MCP server so
 AI assistants can read the meter. No browser, no installer, no runtime.
 
-![Two charts with notes and sections](images/overview.png)
+![Dragging channels between charts, then building a filter chain](images/demo.gif)
 
-*The screenshots show made-up sample data.*
+*The animation and screenshots show made-up sample data.*
 
 ## Download
 
