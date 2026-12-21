@@ -22,7 +22,7 @@ The programs are not code-signed, so Windows SmartScreen may warn you on first s
 ## Requirements
 
 - Windows 10 or 11 with a Bluetooth LE adapter (built and tested on Windows 11)
-- An Atorch meter. Tested with the **B50**. Others such as J7-C, UD18 and DL24 should
+- An Atorch meter. Tested with the **B50** and **T3**. Others such as J7-C, UD18 and DL24 should
   work but are untested.
 
 ## Getting started
